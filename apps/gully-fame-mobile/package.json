@@ -40,7 +40,7 @@
     "expo-asset": "~12.0.13",
     "expo-auth-session": "~7.0.11",
     "expo-av": "~16.0.7",
-    "expo-camera": "~17.0.10",
+    "expo-camera": "~57.0.4",
     "expo-clipboard": "~8.0.8",
     "expo-constants": "~18.0.10",
     "expo-dev-client": "~6.0.21",
